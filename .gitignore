@@ -37,6 +37,7 @@
 *.xcodeproj
 *.xcworkspace
 *.sln
+*.slnx
 *.suo
 *.opensdf
 *.sdf
@@ -78,6 +79,9 @@ DerivedDataCache/*
 
 # Rider/VS generated project files for source-build engine association
 *.VC.VC.opendb
+
+# Claude Code: track shared project notes, ignore per-machine settings
+.claude/settings.local.json
 
 # OS junk
 .DS_Store
